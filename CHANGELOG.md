@@ -29,13 +29,13 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 65 project files since the last release:
+- [kc] kettle-jem/template: updated 70 project files since the last release:
   - code and tests (4)
   - configuration (2)
   - dependencies (30)
-  - documentation (2)
-  - other (7)
-  - workflows (20)
+  - documentation (3)
+  - other (10)
+  - workflows (21)
 
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
   badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
