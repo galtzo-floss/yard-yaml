@@ -87,6 +87,15 @@ RSpec.describe Yard::Yaml::Discovery do
   end
 
   describe "integration via Plugin.activate" do
+    # Requiring the "yard-yaml" plugin entry file (e.g. from version_spec.rb)
+    # runs Plugin.activate at load time, outside any example, so the global
+    # spec_helper `after` reset never clears it. Establish the documented
+    # "nil until activation" precondition explicitly so this test is
+    # order-independent regardless of which spec files share a process.
+    before do
+      Yard::Yaml.__reset_state__
+    end
+
     it "sets Yard::Yaml.pages after activation" do
       _p1 = write("docs/act.yml", "x: 1\n")
 
