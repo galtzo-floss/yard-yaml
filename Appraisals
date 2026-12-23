@@ -123,3 +123,15 @@ appraise "rdoc-7-0-plus" do
   eval_gemfile "modular/rdoc/v7_0_plus.gemfile"
   eval_gemfile "modular/x_std_libs.gemfile"
 end
+
+appraise "rdoc-8-2-plus" do
+  eval_gemfile "modular/rdoc/v8_2_plus.gemfile"
+  eval_gemfile "modular/x_std_libs.gemfile"
+end
+
+appraise "perf" do
+  # Performance regression guards, for .github/workflows/perf.yml
+  # (Duel requires Ruby 3.4 or later)
+  eval_gemfile "modular/duel.gemfile"
+  eval_gemfile "modular/x_std_libs.gemfile"
+end
