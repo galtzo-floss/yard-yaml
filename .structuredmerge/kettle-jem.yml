@@ -235,7 +235,10 @@ workflows:
         requirement: "~> 6.11"
       - label: "7.0+"
         slug: "7_0_plus"
-        requirement: ">= 7.0"
+        requirement: "~> 7.0"
+      - label: "8.2+"
+        slug: "8_2_plus"
+        requirement: ">= 8.2"
     gemfile_pattern: "gemfiles/modular/rdoc/v{version}.gemfile"
     appraisal_gemfiles:
       - "modular/x_std_libs.gemfile"
